@@ -73,12 +73,13 @@ data:
 known_check:
   date: '2026-12-31'
   sources:
-  - Gaia DR4 source table and eclipsing binary table
+  - Gaia DR4 source table, eclipsing binary table and variability classes
   - All Skydex data tables, by position
   - The public roman-1400 lists on GitHub (phyous)
   result: None of the 29 is in the Gaia DR4 table of eclipsing binaries; stars that are were removed. Gaia DR4 flags
-    six as variable without giving a type. One star, F2-16-909, appears as an unnamed row in two Skydex search tables,
-    without a claim. SIMBAD, VizieR and the AAVSO variable star index (VSX) could not be reached and were not checked.
+    six as variable. Its automatic classifier already sorts two of them, F2-9-117 and F2-15-77, under eclipsing
+    stars, but gives no orbit. One star, F2-16-909, appears as an unnamed row in two Skydex search tables, without
+    a claim. SIMBAD, VizieR and the AAVSO variable star index (VSX) could not be reached and were not checked.
 reported_to: not yet
 viewer_data:
   plot:
