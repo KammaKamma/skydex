@@ -57,17 +57,22 @@ reproduce:
     label: The eight stars, with periods and Gaia data
   - path: findings/code/roman-1098-stare-shallow-dips/dips.csv
     label: All 19 dips, with time, depth and length
+  - path: findings/code/roman-1098-stare-shallow-dips/earlier.py
+    label: Times the dip of 4 December
   - path: findings/code/roman-1098-stare-shallow-dips/light_curves.csv
     label: Light curves of the eight stars
+  - path: findings/code/roman-1098-stare-shallow-dips/images_4_5_december.csv
+    label: Brightness in the images of 4 and 5 December
   - path: findings/code/roman-1098-stare-shallow-dips/lead_folded.csv
     label: The star in the chart, folded on 7.761 hours
-  data_inputs: Public Level 4 source catalogues of Roman WFI program 1098 (F129), from MAST
+  data_inputs: Public Level 4 source catalogues of Roman WFI programs 1098 (F129) and 1097 (F106, F158, F184), from
+    MAST
 credit:
-  observed_by: NASA Nancy Grace Roman Space Telescope, WFI program 1098
+  observed_by: NASA Nancy Grace Roman Space Telescope, WFI programs 1097 and 1098
   measured_by: KammaKamma, with the AI system Claude (Anthropic)
   found_by: KammaKamma, with the AI system Claude (Anthropic)
 data:
-  survey: Roman WFI program 1098
+  survey: Roman WFI programs 1097 and 1098
   release: Public data as of 31 December 2026
   usage_rules: Public data via MAST
 known_check:
@@ -143,12 +148,14 @@ I matched the public catalogues of all images in both fields, for all 18 detecto
 |---|---|---|---|
 | F1-3-44 | 10% | 3 | 10.13 or 20.26 hours |
 | F1-3-230 | 2 to 3% | 3 | 14.13 or 28.27 hours |
-| F2-18-723 | 3 to 5% | 4 | 12.29 hours, less likely 6.15 |
+| F2-18-723 | 3 to 5% | 4 | 12.293 hours, less likely 6.147 |
 | F2-8-151 (chart) | 3% | 5 | 7.76 or 15.52 hours |
 | F2-1-147 | 4% | 1 | unknown |
 | F2-2-287 | 3% | 1, cut by a gap | unknown |
 | F2-9-593 | 3% | 1 | unknown |
 | F2-14-108 | 3% | 1 | unknown |
+
+F2-18-723 was seen again. On 4 December 2026, two weeks earlier, Roman program 1097 imaged it in the F158 filter (1.6 micrometres), and it dipped by 3.5%. All five dips fit a rhythm of 6.1465 hours to within a minute. The dip is about as deep as in F129, so the crossing body blocks both colors alike.
 
 F2-1-147 has the clearest planet-like shape. Its single dip lasted 2.3 hours and has a flat bottom, as expected when a small body crosses the whole face of a star.
 
