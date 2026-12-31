@@ -73,11 +73,12 @@ data:
 known_check:
   date: '2026-12-31'
   sources:
-  - Gaia DR4 source table and eclipsing binary table
+  - Gaia DR4 source table, eclipsing binary table and variability classes
   - All Skydex data tables, by position
   - The public roman-1400 lists on GitHub (phyous)
   result: None of the eight is in the Gaia DR4 table of eclipsing binaries or in any Skydex table. Gaia DR4 flags
-    F2-8-151 and F2-1-147 as variable without giving a type. SIMBAD, VizieR and the AAVSO variable star index (VSX)
+    F2-8-151 and F2-1-147 as variable; it sorts F2-1-147 under stars with spots or flares and gives no type for
+    F2-8-151. Its table of planet transits lists neither. SIMBAD, VizieR and the AAVSO variable star index (VSX)
     could not be reached and were not checked.
 reported_to: not yet
 viewer_data:
