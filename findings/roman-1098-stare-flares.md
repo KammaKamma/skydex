@@ -72,7 +72,7 @@ data:
 known_check:
   date: '2026-12-31'
   sources:
-  - Gaia DR4 source table and eclipsing binary table
+  - Gaia DR4 source table, eclipsing binary table and variability classes
   - All Skydex data tables, by position
   - The public roman-1400 lists on GitHub (phyous)
   result: No earlier report found. None of the 16 is in a Skydex table, and Gaia DR4 does not flag the three it
