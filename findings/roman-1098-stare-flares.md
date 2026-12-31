@@ -112,7 +112,7 @@ I matched the public catalogues of all images in both fields, for all 18 detecto
 
 ## Results
 
-The chart shows F2-5-1040, a 21.2 magnitude star. It jumped to 2.1 times its normal light, faded quickly at first and then slowly, and was still about 3% above normal two hours later. This is the typical shape of a flare. F2-11-2574, at magnitude 23.4, also doubled.
+The chart shows F2-5-1040, a 21.2 magnitude star. It jumped to 2.1 times its normal light, faded quickly at first and then slowly, with a small second bump after about an hour. Two hours after the peak it was still about 3% above normal. This is the typical shape of a flare. F2-11-2574, at magnitude 23.4, also doubled.
 
 The other 14 rose by 3 to 25%. Nine of the 16 flares are cut by a gap in the data, so their true peak or length is unknown. All values are in `catalog.csv`.
 
