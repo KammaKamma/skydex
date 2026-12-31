@@ -5,7 +5,7 @@ short_description: 15 stars vary like clockwork every 1.0 to 3.6 hours; one look
   hours.
 claim: 15 stars in two fields watched by Roman for two days each in December 2026 vary smoothly every 1.0 to 3.6
   hours. In 7 of them every second dip differs, as in a tight pair of stars with twice that period. The shortest
-  such orbit would be 2.063 hours.
+  such orbit would be 2.0629 hours; images in another filter from two weeks earlier show the same rhythm.
 claim_type: candidate detection
 status: candidate
 kind: variable-star
@@ -38,10 +38,13 @@ summary_rows:
   dim: 13 near RA 136, Dec -70 · 2 near RA 84, Dec -34
 - label: star in the chart
   value: F2-17-1559 · 21.9 mag (F129, AB)
-  dim: likely orbit 2.063 hours; light changes by about 20% in all
+  dim: likely orbit 2.0629 ± 0.0001 hours; light changes by about 20% in all
 - label: likely pairs
   value: 7 stars
   dim: orbits of 2.06, 2.86, 3.81, 4.59, 5.82, 6.53 and 7.27 hours
+- label: seen again
+  value: 2 stars
+  dim: F2-17-1559 and F2-15-1342 kept the same rhythm on 4 and 5 December 2026
 - label: other stars
   value: '8'
   dim: every 1.02 to 2.93 hours; pulsating stars or pairs with equal dips
@@ -55,17 +58,22 @@ reproduce:
     label: Measures every period and the unequal dips from the light curves
   - path: findings/code/roman-1098-stare-fast-variables/catalog.csv
     label: The 15 stars, with periods and Gaia data
+  - path: findings/code/roman-1098-stare-fast-variables/earlier.py
+    label: Joins the images of 4 and 5 December
   - path: findings/code/roman-1098-stare-fast-variables/light_curves.csv
     label: Light curves of the 15 stars
+  - path: findings/code/roman-1098-stare-fast-variables/images_4_5_december.csv
+    label: Brightness in the images of 4 and 5 December
   - path: findings/code/roman-1098-stare-fast-variables/lead_folded.csv
     label: The star in the chart, folded on 2.0629 hours
-  data_inputs: Public Level 4 source catalogues of Roman WFI program 1098 (F129), from MAST
+  data_inputs: Public Level 4 source catalogues of Roman WFI programs 1098 (F129) and 1097 (F106, F158, F184), from
+    MAST
 credit:
-  observed_by: NASA Nancy Grace Roman Space Telescope, WFI program 1098
+  observed_by: NASA Nancy Grace Roman Space Telescope, WFI programs 1097 and 1098
   measured_by: KammaKamma, with the AI system Claude (Anthropic)
   found_by: KammaKamma, with the AI system Claude (Anthropic)
 data:
-  survey: Roman WFI program 1098
+  survey: Roman WFI programs 1097 and 1098
   release: Public data as of 31 December 2026
   usage_rules: Public data via MAST
 known_check:
@@ -153,27 +161,29 @@ Roman watched two fields for two days each: one near RA 84.1, Dec -33.9 on 29 to
 
 I matched the public catalogues of all images in both fields, for all 18 detectors, and built a light curve for every object. Shifts common to all stars on a detector were removed using neighbouring steady stars. I searched the point-like stars for smooth, repeating changes. I kept stars with a clear period below four hours and removed those with a period in Gaia DR4. One of these, Gaia DR4 5222184562649890176, served as a check: Gaia gives 1.1982 hours, and I measured 1.1983. To test for unequal dips I compared a model with equal dips and one with unequal dips, separately in the first and second half of the data. I counted a star as a likely pair only if both halves showed the same difference at the same point of the orbit. I also measured each star in the original images at its brightest and faintest; the changes agree with the catalogue values to about 1%.
 
+For some stars Roman program 1097 took images on 4 and 5 December 2026 in other filters. I measured these stars there as a separate test.
+
 ## Results
 
 | star | period | likely orbit |
 |---|---|---|
-| F2-17-1559 (chart) | 1.031 h | 2.063 h |
-| F2-15-1342 | 1.430 h | 2.859 h |
+| F2-17-1559 (chart) | 1.031 h | 2.0629 h |
+| F2-15-1342 | 1.430 h | 2.8594 h |
 | F2-4-1037 | 1.907 h | 3.814 h |
 | F2-6-1488 | 2.294 h | 4.588 h |
 | F1-4-223 | 2.909 h | 5.818 h |
 | F2-5-791 | 3.264 h | 6.528 h |
 | F2-2-618 | 3.634 h | 7.267 h |
 
-The dips of F2-17-1559 reach 10 and 7% below its average light. F2-5-791 has dips with a flat bottom, so one star seems to pass completely in front of or behind the other. The other eight stars are in `catalog.csv`.
+The dips of F2-17-1559 reach 10 and 7% below its average light. On 5 December, 13 days earlier, 17 images in the F184 filter (1.8 micrometres) show the same up and down, almost equally strong (94%). Only one period fits both dates: 2.0629 ± 0.0001 hours for the full orbit. F2-15-1342 was also seen again, on 4 December in two filters, and 2.8594 hours fits all of its data best. F2-5-791 has dips with a flat bottom, so one star seems to pass completely in front of or behind the other. The other eight stars are in `catalog.csv`.
 
 ## Discussion
 
-In a 2.06-hour orbit there is only room for small, dense bodies. F2-17-1559 could be two of the smallest stars, or one small star stretched by an unseen white dwarf. The data cannot tell these apart. A pulsating star is less likely, because its dips would not normally alternate, but it is not excluded.
+In a 2.06-hour orbit there is only room for small, dense bodies. F2-17-1559 could be two of the smallest stars, or one small star stretched by an unseen white dwarf. The data cannot tell these apart. The star is about as bright in F184 (21.95 mag) as in F129 (21.92 mag), so its light comes from a cool star; a hot star would be several tenths of a magnitude fainter in F184. That, the alternating dips and the equal strength in both filters speak against a pulsating star, which would be hotter and bluer at such a short period.
 
 F1-7-207 and F2-6-569 vary every 1.0 and 1.6 hours and are rather blue in Gaia. That fits pulsating stars. The alternation in F1-4-223 is small and is the weakest of the seven.
 
-There is only one filter, no spectrum and no distance. A second filter or a spectrum of F2-17-1559 would show whether a white dwarf is present.
+There is no spectrum and no distance. An image in blue or ultraviolet light, or a spectrum, would show whether F2-17-1559 contains a white dwarf.
 
 ## Corrections
 
