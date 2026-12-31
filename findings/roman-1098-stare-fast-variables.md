@@ -1,9 +1,9 @@
 ---
 id: roman-1098-stare-fast-variables
-name: 16 fast, regular variable stars in two Roman stare fields, one a likely 2.06-hour pair
-short_description: 16 stars vary like clockwork every 1.0 to 3.6 hours; one looks like two bodies circling in 2.06
+name: 15 fast, regular variable stars in two Roman stare fields, one a likely 2.06-hour pair
+short_description: 15 stars vary like clockwork every 1.0 to 3.6 hours; one looks like two bodies circling in 2.06
   hours.
-claim: 16 stars in two fields watched by Roman for two days each in December 2026 vary smoothly every 1.0 to 3.6
+claim: 15 stars in two fields watched by Roman for two days each in December 2026 vary smoothly every 1.0 to 3.6
   hours. In 7 of them every second dip differs, as in a tight pair of stars with twice that period. The shortest
   such orbit would be 2.063 hours.
 claim_type: candidate detection
@@ -13,7 +13,7 @@ uat:
 - Periodic variable stars
 - Close binary stars
 moving: false
-batch_count: 16
+batch_count: 15
 discoverer: KammaKamma (@KammaKamma)
 discovered_date: '2026-12-31'
 viewer: data-plot
@@ -34,8 +34,8 @@ identifiers:
 - F2-17-1559 (working name of the star shown)
 summary_rows:
 - label: stars
-  value: '16'
-  dim: 14 near RA 136, Dec -70 · 2 near RA 84, Dec -34
+  value: '15'
+  dim: 13 near RA 136, Dec -70 · 2 near RA 84, Dec -34
 - label: star in the chart
   value: F2-17-1559 · 21.9 mag (F129, AB)
   dim: likely orbit 2.063 hours; light changes by about 20% in all
@@ -43,20 +43,20 @@ summary_rows:
   value: 7 stars
   dim: orbits of 2.06, 2.86, 3.81, 4.59, 5.82, 6.53 and 7.27 hours
 - label: other stars
-  value: '9'
+  value: '8'
   dim: every 1.02 to 2.93 hours; pulsating stars or pairs with equal dips
 - label: brightness
-  value: 17.3 to 22.8 mag (F129, AB)
-  dim: 5 of the 16 are in Gaia DR4
+  value: 19.4 to 22.8 mag (F129, AB)
+  dim: 4 of the 15 are in Gaia DR4
 reproduce:
   command: python3 findings/code/roman-1098-stare-fast-variables/check.py
   files:
   - path: findings/code/roman-1098-stare-fast-variables/check.py
     label: Measures every period and the unequal dips from the light curves
   - path: findings/code/roman-1098-stare-fast-variables/catalog.csv
-    label: The 16 stars, with periods and Gaia data
+    label: The 15 stars, with periods and Gaia data
   - path: findings/code/roman-1098-stare-fast-variables/light_curves.csv
-    label: Light curves of the 16 stars
+    label: Light curves of the 15 stars
   - path: findings/code/roman-1098-stare-fast-variables/lead_folded.csv
     label: The star in the chart, folded on 2.0629 hours
   data_inputs: Public Level 4 source catalogues of Roman WFI program 1098 (F129), from MAST
@@ -71,12 +71,13 @@ data:
 known_check:
   date: '2026-12-31'
   sources:
-  - Gaia DR4 source table and eclipsing binary table
+  - Gaia DR4 source table, eclipsing binary table and variability classes
   - All Skydex data tables, by position
   - The public roman-1400 lists on GitHub (phyous)
-  result: No earlier report found. None of the 16 is in the Gaia DR4 table of eclipsing binaries or in any Skydex
-    table. Gaia DR4 flags four of them as variable; its other variability tables were not checked. SIMBAD, VizieR
-    and the AAVSO variable star index (VSX) could not be reached and were not checked.
+  result: No earlier report found. None of the 15 is in the Gaia DR4 table of eclipsing binaries or in any Skydex
+    table. Gaia DR4 flags three as variable. Its automatic classifier sorts F1-7-207 under pulsating and F2-5-791
+    under eclipsing stars, without a period. SIMBAD, VizieR and the AAVSO variable star index (VSX) could not be
+    reached and were not checked.
 reported_to: not yet
 viewer_data:
   plot:
@@ -142,7 +143,7 @@ viewer_data:
 
 ## Plain-language summary
 
-These 16 stars get brighter and fainter again and again, as regularly as a clock, some of them every hour. There are two common reasons. Some stars swell and shrink. Others are two stars so close together that gravity stretches them into egg shapes, and we see them from the side and from the end in turn. In seven of the stars every second dip looks different, which points to the second reason. The fastest of these pairs would need only about two hours for one orbit.
+These 15 stars get brighter and fainter again and again, as regularly as a clock, some of them every hour. There are two common reasons. Some stars swell and shrink. Others are two stars so close together that gravity stretches them into egg shapes, and we see them from the side and from the end in turn. In seven of the stars every second dip looks different, which points to the second reason. The fastest of these pairs would need only about two hours for one orbit.
 
 ## Introduction
 
@@ -150,7 +151,7 @@ Roman watched two fields for two days each: one near RA 84.1, Dec -33.9 on 29 to
 
 ## Methods
 
-I matched the public catalogues of all images in both fields, for all 18 detectors, and built a light curve for every object. Shifts common to all stars on a detector were removed using neighbouring steady stars. I searched the point-like stars for smooth, repeating changes. I kept stars with a clear period below four hours and removed those already listed as eclipsing in Gaia DR4. To test for unequal dips I compared a model with equal dips and one with unequal dips, separately in the first and second half of the data. I counted a star as a likely pair only if both halves showed the same difference at the same point of the orbit. I also measured each star in the original images at its brightest and faintest; the changes agree with the catalogue values to about 1%.
+I matched the public catalogues of all images in both fields, for all 18 detectors, and built a light curve for every object. Shifts common to all stars on a detector were removed using neighbouring steady stars. I searched the point-like stars for smooth, repeating changes. I kept stars with a clear period below four hours and removed those with a period in Gaia DR4. One of these, Gaia DR4 5222184562649890176, served as a check: Gaia gives 1.1982 hours, and I measured 1.1983. To test for unequal dips I compared a model with equal dips and one with unequal dips, separately in the first and second half of the data. I counted a star as a likely pair only if both halves showed the same difference at the same point of the orbit. I also measured each star in the original images at its brightest and faintest; the changes agree with the catalogue values to about 1%.
 
 ## Results
 
@@ -164,13 +165,13 @@ I matched the public catalogues of all images in both fields, for all 18 detecto
 | F2-5-791 | 3.264 h | 6.528 h |
 | F2-2-618 | 3.634 h | 7.267 h |
 
-The dips of F2-17-1559 reach 10 and 7% below its average light. F2-5-791 has dips with a flat bottom, so one star seems to pass completely in front of or behind the other. The other nine stars are in `catalog.csv`.
+The dips of F2-17-1559 reach 10 and 7% below its average light. F2-5-791 has dips with a flat bottom, so one star seems to pass completely in front of or behind the other. The other eight stars are in `catalog.csv`.
 
 ## Discussion
 
 In a 2.06-hour orbit there is only room for small, dense bodies. F2-17-1559 could be two of the smallest stars, or one small star stretched by an unseen white dwarf. The data cannot tell these apart. A pulsating star is less likely, because its dips would not normally alternate, but it is not excluded.
 
-F1-7-207, F2-16-404 and F2-6-569 vary every 1.0 to 1.6 hours and are rather blue in Gaia. That fits pulsating stars. The alternation in F1-4-223 is small and is the weakest of the seven.
+F1-7-207 and F2-6-569 vary every 1.0 and 1.6 hours and are rather blue in Gaia. That fits pulsating stars. The alternation in F1-4-223 is small and is the weakest of the seven.
 
 There is only one filter, no spectrum and no distance. A second filter or a spectrum of F2-17-1559 would show whether a white dwarf is present.
 
