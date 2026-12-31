@@ -71,7 +71,7 @@ data:
 known_check:
   date: '2026-12-31'
   sources:
-  - Gaia DR4 source table and eclipsing binary table
+  - Gaia DR4 source table, eclipsing binary table and variability classes
   - All Skydex data tables, by position
   - The public roman-1400 lists on GitHub (phyous)
   result: No earlier report found. The object is not in Gaia DR4 and not in any Skydex table. SIMBAD, VizieR and
