@@ -1,9 +1,9 @@
 ---
 id: roman-1098-stare-eclipsing-candidates
 name: 29 eclipsing star candidates in two Roman stare fields
-short_description: 29 stars dip by 5 to 39% in two-day Roman stares; 15 dip more than once and 13 have a period.
+short_description: 29 stars dip by 5 to 39% in two-day Roman stares; 16 dip more than once and 13 have a period.
 claim: 29 stars in two fields watched by Roman for two days each in December 2026 show dips of 5 to 39% that look
-  like one star passing in front of another. 15 dip more than once, and 13 have a likely orbital period between
+  like one star passing in front of another. 16 dip more than once, and 13 have a likely orbital period between
   5.7 and 33.5 hours.
 claim_type: candidate detection
 status: candidate
@@ -35,10 +35,10 @@ summary_rows:
   value: '29'
   dim: 26 near RA 136, Dec -70 · 3 near RA 84, Dec -34
 - label: dip more than once
-  value: 15 stars
+  value: 16 stars
   dim: 13 of them with a likely period
 - label: one whole dip seen
-  value: 5 stars
+  value: 4 stars
   dim: period unknown
 - label: one dip cut by a gap
   value: 9 stars
@@ -57,17 +57,22 @@ reproduce:
     label: The 29 stars, with periods and Gaia data
   - path: findings/code/roman-1098-stare-eclipsing-candidates/dips.csv
     label: All 70 dips, with time, depth and length
+  - path: findings/code/roman-1098-stare-eclipsing-candidates/earlier.py
+    label: Times the dips of 5 December
   - path: findings/code/roman-1098-stare-eclipsing-candidates/light_curves.csv
     label: Light curves of the 29 stars
+  - path: findings/code/roman-1098-stare-eclipsing-candidates/images_4_5_december.csv
+    label: Brightness in the images of 4 and 5 December
   - path: findings/code/roman-1098-stare-eclipsing-candidates/lead_folded.csv
     label: The star in the chart, folded on its period
-  data_inputs: Public Level 4 source catalogues of Roman WFI program 1098 (F129), from MAST
+  data_inputs: Public Level 4 source catalogues of Roman WFI programs 1098 (F129) and 1097 (F106, F158, F184), from
+    MAST
 credit:
-  observed_by: NASA Nancy Grace Roman Space Telescope, WFI program 1098
+  observed_by: NASA Nancy Grace Roman Space Telescope, WFI programs 1097 and 1098
   measured_by: KammaKamma, with the AI system Claude (Anthropic)
   found_by: KammaKamma, with the AI system Claude (Anthropic)
 data:
-  survey: Roman WFI program 1098
+  survey: Roman WFI programs 1097 and 1098
   release: Public data as of 31 December 2026
   usage_rules: Public data via MAST
 known_check:
@@ -141,9 +146,11 @@ I matched the public catalogues of all images in both fields, for all 18 detecto
 
 The chart shows F2-10-2300, whose two dips are 34 and 25% deep and alternate every 2.854 hours, so the full orbit takes 5.708 hours. The full list is in `catalog.csv`. The column `evidence` gives the grade:
 
-- **Repeats** (15 stars): two or more dips. For 13 of them I give a period.
-- **One whole dip** (5 stars): start and end were both seen.
+- **Repeats** (16 stars): two or more dips. For 13 of them I give a period.
+- **One whole dip** (4 stars): start and end were both seen.
 - **One dip, cut by a gap** (9 stars): real in the images, but its full shape is unknown.
+
+Two stars were seen again. Roman program 1097 took images of part of the field on 4 and 5 December 2026. F2-16-909 dipped by 17% on 5 December in the F184 filter, at a time that fits a dip every 7.0874 hours to within a minute. F2-14-373, with one dip in the main data, dipped again by 16% on the same day.
 
 F1-17-29 stands out: one dip of about 40% that lasted 4.5 hours.
 
